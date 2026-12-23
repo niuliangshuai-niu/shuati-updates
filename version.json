@@ -1,0 +1,12 @@
+﻿{
+    "size":  9217019,
+    "versionName":  "2.1.19",
+    "sha256":  "9bc83f1d009b50529d5ed09ddbeeea6f4ea8e3e4829c0080e6812e18c1d69b55",
+    "versionCode":  40,
+    "apkUrls":  [
+                    "https://cdn.jsdelivr.net/gh/niuliangshuai-niu/shuati-updates@main/shuati.apk",
+                    "https://fastly.jsdelivr.net/gh/niuliangshuai-niu/shuati-updates@main/shuati.apk",
+                    "https://github.com/niuliangshuai-niu/shuati-updates/releases/download/v2.1.19/shuati.apk"
+                ],
+    "notes":  "Update check via CDN mirror; auto prompt on open."
+}
